@@ -1,0 +1,104 @@
+# Exercise: Sentiment Analysis - Gitignore
+# This .gitignore is specific to the exercise_sentimental_analysis folder
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+ENV/
+
+# Jupyter Notebooks
+.ipynb_checkpoints/
+*.ipynb
+
+# Environment variables and secrets (CRITICAL - must be excluded)
+# NEVER commit .env files - they contain API keys!
+.env
+.env.local
+.env.*.local
+*.env
+**/.env
+**/.env.local
+.env.example  # Remove if contains actual values
+# Explicitly exclude .env in root
+/.env
+/exercise_sentimental_analysis/.env
+
+# API Keys and Tokens (if accidentally committed)
+*_token.txt
+*_key.txt
+secrets.json
+config.json
+
+# Data files (sensitive - contains review texts)
+# NEVER commit CSV files - they contain full review texts!
+data/*.csv
+data/*.parquet
+data/*.json
+data/*.xlsx
+data/*.xls
+!data/.gitkeep
+
+# Also exclude CSV files in root directory
+*.csv
+!requirements*.csv  # Allow requirements CSV if needed (unlikely)
+comments*.csv
+*_comments*.csv
+*_3000.csv
+*_analyzed.csv
+*_sentiment*.csv
+*_examples.csv
+
+# Cache and temporary files
+*.cache
+*.log
+*.tmp
+*.temp
+nul
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+
+# Output files (keep sample only)
+outputs/*.pdf
+outputs/charts/*.png
+outputs/figures/*.png
+!outputs/Review_Analysis_Report_sample.pdf
+
+# Large files
+*.zip
+*.tar.gz
+*.rar
+
+# Hugging Face cache
+.cache/
+huggingface/
+
+# Streamlit
+.streamlit/secrets.toml
+
